@@ -79,6 +79,10 @@ Start a new session, then ask for it by name:
 /charles-hero-mockups four landing-page heroes for a ceramics studio, from my reference folder
 /charles-store-screenshots three App Store screenshot sets for my habit tracker, from the captures in ./shots
 /charles-learn-anything help me understand anti-aliasing
+/charles-ai-ugc-ads create three 20-second product ads from this product brief
+/charles-ecommerce-ad-campaigns build 10 distinct ad concepts for this offer
+/charles-product-photography plan a Shopify gallery from these product photos
+/charles-social-content-engine build a 30-day content calendar for this brand
 ```
 
 Codex uses `$charles-unslop` instead of the slash.
@@ -112,6 +116,10 @@ Each drop goes deep on a single craft.
 | [charles-design-laws](skills/drops/charles-design-laws/) | A screen or flow feels confusing or cluttered: too many choices, groups that don't read as groups, nothing that says what to do next |
 | [charles-create-posters](skills/drops/charles-create-posters/) | You want a poster people share for a company, brand or project: one witty picture that could only be that subject, with the art direction of Quartr's posters (earnings details only when you ask) |
 | [charles-app-audit](skills/drops/charles-app-audit/) | Your app is about to go live and you want to know what could get you hacked, sued or hit with a surprise bill: keys in the browser, a database anyone can read, texts or AI anyone can trigger, no spending cap, and the privacy and store rules |
+| [charles-ai-ugc-ads](skills/drops/charles-ai-ugc-ads/) | You need truthful creator-style AI video ads, from product facts and hooks through scripts, shot plans and generator prompts |
+| [charles-ecommerce-ad-campaigns](skills/drops/charles-ecommerce-ad-campaigns/) | You need a batch of distinct product ad concepts, AIDA copy, creative direction and a testing plan |
+| [charles-product-photography](skills/drops/charles-product-photography/) | You need accurate AI product shots, packshots, lifestyle images or a complete e-commerce image gallery |
+| [charles-social-content-engine](skills/drops/charles-social-content-engine/) | You need a practical monthly social calendar with content pillars, static posts, carousels, reels and captions |
 
 ### [Editing](skills/editing/): how I make my reels
 
@@ -153,6 +161,8 @@ Each drop goes deep on a single craft.
   [Practical Animation Tips](https://animations.dev/learn/animation-theory/practical-animation-tips) lesson, and the
   [Animations](https://www.interfacecraft.dev/library/animation-tips) lesson in Josh Puckett's Interface Craft. Its
   README credits each one.
+- `charles-ai-ugc-ads`, `charles-ecommerce-ad-campaigns`, `charles-product-photography` and
+  `charles-social-content-engine` are original workflows developed for AI-assisted commercial creative production.
 - `charles-extract-aesthetic` takes inspiration from ibelick's
   [extract-taste](https://github.com/ibelick/skills/tree/main/skills/extract-taste) and Easya's
   [three steps for AI pictures that don't look AI](https://x.com/Callmeeasya/status/2128324951598129251).

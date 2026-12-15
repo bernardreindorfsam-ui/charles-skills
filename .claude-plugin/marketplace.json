@@ -4,7 +4,7 @@
     "name": "Charles Liu"
   },
   "metadata": {
-    "description": "Charles' skills for Claude Code and Codex: design craft, his reel pipeline, everyday helpers and specialist drops",
+    "description": "Charles' skills for Claude Code and Codex: design craft, reel production, everyday helpers, specialist drops and original AI creative production workflows",
     "version": "1.0.0"
   },
   "plugins": [
@@ -55,7 +55,7 @@
     },
     {
       "name": "drops",
-      "description": "Specialist skills that go deep on one craft: poster-like landing-page heroes, live hero effects that arrive one at a time and stack, liquid glass that bends a hero's real photo and headline in four looks, posters for company moments in the Quartr style, and an audit of what could get an app hacked, sued or billed",
+      "description": "Specialist creative skills: poster-like landing-page heroes, visual effects, liquid glass, campaign posters, app audits, AI UGC video ads, e-commerce ad campaigns, product photography and social content systems",
       "source": "./",
       "strict": false,
       "skills": [
@@ -65,7 +65,11 @@
         "./skills/drops/charles-create-posters",
         "./skills/drops/charles-app-audit",
         "./skills/drops/charles-hero-effects",
-        "./skills/drops/charles-liquid-glass"
+        "./skills/drops/charles-liquid-glass",
+        "./skills/drops/charles-ai-ugc-ads",
+        "./skills/drops/charles-ecommerce-ad-campaigns",
+        "./skills/drops/charles-product-photography",
+        "./skills/drops/charles-social-content-engine"
       ]
     }
   ]

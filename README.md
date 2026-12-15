@@ -163,3 +163,29 @@ Each drop goes deep on a single craft.
   README credits each one.
 - `charles-ai-ugc-ads`, `charles-ecommerce-ad-campaigns`, `charles-product-photography` and
   `charles-social-content-engine` are original workflows developed for AI-assisted commercial creative production.
+- `charles-extract-aesthetic` takes inspiration from ibelick's
+  [extract-taste](https://github.com/ibelick/skills/tree/main/skills/extract-taste) and Easya's
+  [three steps for AI pictures that don't look AI](https://x.com/Callmeeasya/status/2128324951598129251).
+- `charles-design-tips` takes twelve of its tips from Dan Liu's threads on
+  [text layout](https://x.com/danliu/status/1576997489529344001) and
+  [choosing colors](https://x.com/danliu/status/1579536039139758080), and eight from Emil Kowalski's design rules
+  ([aiforui.dev](https://aiforui.dev)).
+- `charles-design-laws` is built on Jon Yablonski's [Laws of UX](https://lawsofux.com), Jakob Nielsen's
+  [progressive disclosure](https://www.nngroup.com/articles/progressive-disclosure/), Eric Johnson and Daniel
+  Goldstein's 2003 study of defaults, and Raphael Salaja's [userinterface.wiki](https://www.userinterface.wiki).
+- `charles-hero-effects` runs [Paper Shaders](https://shaders.paper.design) (Apache-2.0), installs Clouds from
+  [Canvas UI](https://canvasui.dev) by David Haz with Canvas UI's own line, and makes depth maps with
+  [Depth Anything V2](https://github.com/DepthAnything/Depth-Anything-V2) Small.
+- `charles-liquid-glass`'s four looks are inspired by Divan Raj's
+  [post on X](https://x.com/desdivj/status/2124447391416033354): I measured his clips frame by frame and wrote my own
+  code.
+- `charles-app-audit` merges ideas from the security skills of Anthropic, Cloudflare, OpenAI, Sentry and Trail of
+  Bits, raroque's vibe-security-skill and BehiSecc's VibeSec-Skill, with OWASP's Top 10 lists and the platforms' and
+  regulators' own rules. Its README links each one.
+
+## License
+
+MIT, except `charles-unslop`, which is CC BY 4.0 like the unslop it's adapted from, and the Paper Shaders inside
+`charles-hero-effects/kit/vendor/`, which keep their Apache-2.0 licence and NOTICE. The fonts in the editing kits are
+under the SIL Open Font License, with each licence beside its font, and the Earth textures and 3D models in
+`charles-3d-explainers/kit` list their sources and licences in a `NOTICE.md` beside them.

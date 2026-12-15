@@ -11,6 +11,10 @@ Specialist skills that each go deep on a single craft.
 | [charles-design-laws](charles-design-laws/) | A screen or flow feels confusing or cluttered: too many choices, groups that don't read as groups, nothing that says what to do next |
 | [charles-create-posters](charles-create-posters/) | You want a poster people share for a company, brand or project: one witty picture that could only be that subject, with the art direction of Quartr's posters (earnings details only when you ask) |
 | [charles-app-audit](charles-app-audit/) | Your app is about to go live and you want to know what could get you hacked, sued or hit with a surprise bill: keys in the browser, a database anyone can read, texts or AI anyone can trigger, no spending cap, and the privacy and store rules |
+| [charles-ai-ugc-ads](charles-ai-ugc-ads/) | You need truthful creator-style AI video ads, from product facts and hooks through scripts, shot plans and generator prompts |
+| [charles-ecommerce-ad-campaigns](charles-ecommerce-ad-campaigns/) | You need a batch of distinct product ad concepts, AIDA copy, creative direction and a testing plan |
+| [charles-product-photography](charles-product-photography/) | You need accurate AI product shots, packshots, lifestyle images or a complete e-commerce image gallery |
+| [charles-social-content-engine](charles-social-content-engine/) | You need a practical monthly social calendar with content pillars, static posts, carousels, reels and captions |
 
 Install one with `npx skills add LemonFace0309/charles-skills --skill <name>`, or the whole shelf in Claude Code:
 
